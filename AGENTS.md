@@ -131,6 +131,8 @@ Owns the multi-agent system that implements the Fuzzy-to-Fact protocol as a Lang
 
 Owns the research methodology layer. Competency questions drive what the platform investigates; graph-builder workflows orchestrate multi-API traversals to answer them.
 
+Methodology for running and reviewing competency questions, including the review-loop lessons: `biosciences-research/docs/competency-questions-guidance.md`.
+
 ---
 
 ### 7. Temporal Engineer
